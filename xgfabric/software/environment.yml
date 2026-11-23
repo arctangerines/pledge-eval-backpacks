@@ -28,10 +28,8 @@ dependencies:
   - ndcctools
   - openfoam
   - paraview
-  - pip
-  - pip:
-    - meshio
-    - tensorflow
-    - keras
-    - tqdm
-    - numpy
+  - meshio
+  - tensorflow
+  - keras
+  - tqdm
+  - numpy
